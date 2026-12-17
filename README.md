@@ -13,7 +13,7 @@
 
 ### Research & Engineering Focus
 
-**M.Eng. (M-MIC) Student & Researcher** at the Institute of Technology of Cambodia (ITC). I build **full-stack autonomous mobile robots** from bare-metal microcontroller interrupts (`1–10 kHz` STM32 / CAN FD) up to real-time optimal control, LiDAR–inertial state estimation, and edge perception (`ROS 2` · `C++17/20` · `CUDA` · `TensorRT`).
+**M.Eng. (M-MIC) Student & Researcher** at the Institute of Technology of Cambodia (ITC) — **DC-Lab** *(Dynamics & Control)* & **ViLa Lab** *(Vision & Language)*. I build **full-stack autonomous mobile robots** from bare-metal microcontroller interrupts (`1–10 kHz` STM32 / CAN FD) up to real-time optimal control, LiDAR–inertial state estimation, and edge perception (`ROS 2` · `C++17/20` · `CUDA` · `TensorRT`).
 
 - **Real-Time Optimal Control & Planning:** Wheel-feasible `50 Hz` LTV-MPC (`0.85 ms` mean ADMM-QP solve time, exact per-wheel norm constraints $\|G_i u_k\|_2 \le v_{w,\max}$), `SE(2)` 6-state LQR with structure-preserving doubling DARE solver, S-Curve & Trapezoidal motion profiling, and `1–10 kHz` embedded inner loops.
 - **State Estimation & Localization:** LiDAR–inertial odometry (`FAST-LIO2` / `Point-LIO` with Livox Mid-360 on Jetson AGX Orin), wheel–IMU extrinsic calibration, EKF, and Square-Root UKF.
