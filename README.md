@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Eang Sokheang — ASTROxLAB Real 4-WIS Swerve Hardware & Robotics Research" width="100%" />
+<img src="assets/banner_v2.jpg" alt="Eang Sokheang — ASTROxLAB Real 4-WIS Swerve Hardware & Robotics Research" width="100%" />
 
 </div>
 
