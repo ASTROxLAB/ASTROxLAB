@@ -2,11 +2,6 @@
 
 <img src="assets/banner.jpg" alt="Eang Sokheang — ASTROxLAB Real 4-WIS Swerve Hardware & Robotics Research" width="100%" />
 
-<br/>
-
-[![ABU Robocon](https://img.shields.io/badge/ABU%20Robocon%202026-Hong%20Kong%20·%201st%20Cambodia-161B22?style=for-the-badge&logo=ros&logoColor=34D399)](https://github.com/ASTROxLAB)
-[![Role](https://img.shields.io/badge/Instructor-NPIC%20Robotics-161B22?style=for-the-badge&logo=stmicroelectronics&logoColor=818CF8)](https://github.com/ASTROxLAB)
-
 </div>
 
 ---
