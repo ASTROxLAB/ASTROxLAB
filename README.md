@@ -8,11 +8,20 @@
 
 ### Research & Engineering Focus
 
-**M.Eng. (M-MIC) Student & Researcher** at the Institute of Technology of Cambodia (ITC) — **DC-Lab** *(Dynamics & Control)* & **ViLa Lab** *(Vision & Language)*. I build **full-stack autonomous mobile robots** from bare-metal microcontroller interrupts (`1–10 kHz` STM32 / CAN FD) up to real-time optimal control, LiDAR–inertial state estimation, and edge perception (`ROS 2` · `C++17/20` · `CUDA` · `TensorRT`).
+I build **full-stack autonomous mobile robots** from bare-metal microcontroller interrupts (`1–10 kHz` STM32 / CAN FD) up to real-time optimal control, LiDAR–inertial state estimation, and edge perception (`ROS 2` · `C++17/20` · `CUDA` · `TensorRT`).
 
-- **Real-Time Optimal Control & Planning:** Wheel-feasible `50 Hz` LTV-MPC (`0.85 ms` mean ADMM-QP solve time, exact per-wheel norm constraints $`\|G_i u_k\|_2 \le v_{w,\max}`$), `SE(2)` 6-state LQR with structure-preserving doubling DARE solver, S-Curve & Trapezoidal motion profiling, and `1–10 kHz` embedded inner loops.
-- **State Estimation & Localization:** LiDAR–inertial odometry (`FAST-LIO2` / `Point-LIO` with Livox Mid-360 on Jetson AGX Orin), wheel–IMU extrinsic calibration, EKF, and Square-Root UKF.
-- **Embedded Vision & Precision Agriculture:** Single-stage instance segmentation & soil-level stem localization (`3.14M` params, `85.0%` mIoU, `7.2 px` stem error) running at `40.6 FPS` (`25.7 W`) on Jetson Orin NX via dual-camera `C++/CUDA/TensorRT` + ROS 2.
+#### Current — Institute of Technology of Cambodia (ITC) *(Oct. 2026 – Present)*
+**M.Eng. (M-MIC) Student & Researcher · DC-Lab *(Dynamics & Control)* & ViLa Lab *(Vision & Language)***
+
+- **Embedded Vision & Precision Agriculture:** Developing real-time crop–weed instance segmentation and soil-level stem localization for an electric autonomous tractor — single-stage `3.14M`-parameter network (`85.0%` mIoU, `69.9%` weed IoU, `7.2 px` stem error) deployed on NVIDIA Jetson Orin NX at `40.6 FPS` (`25.7 W`) via dual-camera `C++/CUDA/TensorRT` + ROS 2.
+- **Wheel-Feasible Optimal Control:** Formulating `50 Hz` LTV-MPC in C++ (`0.85 ms` mean ADMM-QP solve time, `1.6–10.7 mm` mean CTE at `1.5 m/s`) with exact per-wheel norm constraints $`\|G_i u_k\|_2 \le v_{w,\max}`$, paired with `SE(2)` 6-state LQR (structure-preserving doubling DARE solver) and `1–10 kHz` embedded inner loops.
+
+#### Previous & Ongoing — National Polytechnic Institute of Cambodia (NPIC) *(2019 – 2026)*
+**Robotics & Embedded Systems Instructor *(Dec. 2023 – Present)* · Lead Software Engineer, Team NPIC01 *(2025 – Aug. 2026)* · B.Tech. Electronic Engineering *(2019 – 2023)***
+
+- **Team NPIC01 (1st Place Cambodia · ABU Robocon 2026 Hong Kong):** Architected ~80% of the dual-robot software stack (ROS 2, C++, Python, STM32H7) — integrating Livox Mid-360 LiDAR with `FAST-LIO2` / `Point-LIO` on Jetson AGX Orin, `50 Hz` LTV-MPC driving a `3.5 m/s` holonomic base, dual-RealSense TensorRT YOLOv8 (`3–8 ms`), `1 kHz` STM32H7 FreeRTOS CAN FD fuzzy-PID firmware, and a touchscreen mission-control UI.
+- **Swerve-Drive, Odometry & Embedded Firmware:** Built the `SWERVExLAB` omnidirectional platform (ROS 2, STM32 F4/F7/H7, Teensy 4.1 micro-ROS, S-Curve & Trapezoidal profiling, EKF / SR-UKF) and mentored Robocon Cambodia teams (3rd Place 2024 · 8th Place 2025).
+- **B.Tech. Thesis (Grade A):** *Mobile Robot Navigation Optimization Based on A3C Learning* — Mecanum mobile robot on Jetson Xavier NX with 2D LiDAR, IMU, wheel encoders, GMapping SLAM, AMCL, DWA, and A3C reinforcement learning evaluated in Gazebo and real indoor/outdoor trials.
 
 ---
 
