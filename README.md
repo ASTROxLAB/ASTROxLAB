@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Eang Sokheang — ASTROxLAB Robotics & Control Researcher" width="100%" />
+<img src="assets/banner.jpg" alt="Eang Sokheang — ASTROxLAB Real 4-WIS Swerve Hardware & Robotics Research" width="100%" />
 
 <br/>
 
@@ -19,6 +19,33 @@ I build **full-stack autonomous mobile robots** from bare-metal microcontroller 
 - **Real-Time Optimal Control & Planning:** Wheel-feasible `50 Hz` LTV-MPC (`0.85 ms` mean ADMM-QP solve time, exact per-wheel norm constraints $\|G_i u_k\|_2 \le v_{w,\max}$), `SE(2)` 6-state LQR with structure-preserving doubling DARE solver, S-Curve & Trapezoidal motion profiling, and `1–10 kHz` embedded inner loops.
 - **State Estimation & Localization:** LiDAR–inertial odometry (`FAST-LIO2` / `Point-LIO` with Livox Mid-360 on Jetson AGX Orin), wheel–IMU extrinsic calibration, EKF, and Square-Root UKF.
 - **Embedded Vision & Precision Agriculture:** Single-stage instance segmentation & soil-level stem localization (`3.14M` params, `85.0%` mIoU, `7.2 px` stem error) running at `40.6 FPS` (`25.7 W`) on Jetson Orin NX via dual-camera `C++/CUDA/TensorRT` + ROS 2.
+
+---
+
+### Real Hardware & Competition Systems
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/swerve_chassis.jpg" alt="4-WIS Swerve Chassis with Jetson AGX Orin" width="100%" /><br/>
+      <sub><b>4-WIS Swerve Drive Platform</b> · Jetson AGX Orin · Custom Swerve Modules · Onboard Control UI</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/r2_arena.jpg" alt="Team NPIC01 R2 on Robocon 2026 Arena" width="100%" /><br/>
+      <sub><b>Team NPIC01 R2 — Robocon 2026</b> · Autonomous Arena Deployment · 1st Place Cambodia</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/r2_avionics.jpg" alt="R2 Avionics, RealSense and Mission UI" width="100%" /><br/>
+      <sub><b>R2 Avionics &amp; Perception Stack</b> · Intel RealSense · STM32H7 CAN FD · Touchscreen Mission UI</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/hk_jetson_vision.jpg" alt="Live Jetson Vision on RTHK Hong Kong Broadcast" width="100%" /><br/>
+      <sub><b>ABU Robocon 2026 Hong Kong (RTHK)</b> · Live Onboard NVIDIA Jetson Stereo Vision &amp; Telemetry</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
