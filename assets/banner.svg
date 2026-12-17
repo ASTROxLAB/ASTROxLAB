@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Eang Sokheang — ASTROxLAB Robotics and Control Researcher">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="trajGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Main Canvas -->
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#cadGrid)"/>
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#cyanGlow)"/>
+
+  <!-- Top subtle accent bar -->
+  <rect x="52" y="0" width="220" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Left Column: Identity -->
+  <!-- Eyebrow Pill -->
+  <rect x="52" y="40" width="352" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="70" cy="54" r="4" fill="#34D399"/>
+  <text x="84" y="59" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">ASTROxLAB · ITC DC-LAB &amp; VILA LAB</text>
+
+  <!-- Name -->
+  <text x="52" y="124" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Eang Sokheang</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="160" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">M.Eng. Robotics &amp; Control Researcher · ABU Robocon 2026 Lead SW</text>
+  <text x="52" y="186" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Real-Time Optimal Control · Embedded STM32/Teensy Firmware · ROS 2 · Edge AI</text>
+
+  <!-- Gradient Divider -->
+  <rect x="52" y="206" width="596" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <!-- Stack Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="52" y="226" width="132" height="30" rx="7" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="118" y="245" text-anchor="middle" fill="#E0F2FE">ROS 2 · C++20</text>
+
+    <rect x="196" y="226" width="136" height="30" rx="7" fill="#161B22" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="264" y="245" text-anchor="middle" fill="#E0E7FF">LTV-MPC · LQR</text>
+
+    <rect x="344" y="226" width="144" height="30" rx="7" fill="#161B22" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="416" y="245" text-anchor="middle" fill="#D1FAE5">STM32 · CAN FD</text>
+
+    <rect x="500" y="226" width="148" height="30" rx="7" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="574" y="245" text-anchor="middle" fill="#E0F2FE">CUDA · TensorRT</text>
+  </g>
+
+  <!-- Right Column: 4-WIS Swerve + LTV-MPC Schematic Card -->
+  <rect x="742" y="34" width="406" height="232" rx="12" fill="#0A101D" stroke="#243247" stroke-width="1.2"/>
+
+  <!-- Card Header -->
+  <circle cx="764" cy="54" r="3.5" fill="#38BDF8"/>
+  <text x="776" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">4-WIS SWERVE · LTV-MPC HORIZON</text>
+  <text x="1128" y="58" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">ONLINE</text>
+  <line x1="742" y1="70" x2="1148" y2="70" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Coordinate Frame -->
+  <line x1="774" y1="214" x2="1120" y2="214" stroke="#334155" stroke-width="1"/>
+  <line x1="774" y1="214" x2="774" y2="90" stroke="#334155" stroke-width="1"/>
+  <text x="1114" y="208" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">x</text>
+  <text x="780" y="99" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">y</text>
+
+  <!-- Reference Path (dashed) -->
+  <path d="M 790 198 C 855 196, 895 162, 955 138 C 1015 114, 1062 110, 1112 96"
+        fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- Executed + MPC Horizon Curve -->
+  <path d="M 790 198 C 852 194, 898 166, 955 138 C 1012 112, 1060 112, 1112 96"
+        fill="none" stroke="url(#trajGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- MPC Prediction Horizon Dots -->
+  <circle cx="998" cy="121" r="3.5" fill="#38BDF8"/>
+  <circle cx="1038" cy="111" r="3.5" fill="#38BDF8" opacity="0.85"/>
+  <circle cx="1076" cy="104" r="3.5" fill="#34D399" opacity="0.8"/>
+  <circle cx="1112" cy="96" r="4.5" fill="#34D399"/>
+
+  <!-- 4-WIS Swerve Robot Schematic positioned on trajectory at (948, 141), rotated -24 deg -->
+  <g transform="translate(948, 141) rotate(-24)">
+    <!-- Robot Chassis -->
+    <rect x="-26" y="-20" width="52" height="40" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+    <!-- Inner LiDAR dome -->
+    <circle cx="0" cy="0" r="7" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="2.2" fill="#34D399"/>
+    <!-- 4 Steered Swerve Wheel Modules -->
+    <rect x="-23" y="-25" width="13" height="6" rx="2" fill="#38BDF8" transform="rotate(8 -16.5 -22)"/>
+    <rect x="10" y="-25" width="13" height="6" rx="2" fill="#38BDF8" transform="rotate(8 16.5 -22)"/>
+    <rect x="-23" y="19" width="13" height="6" rx="2" fill="#38BDF8" transform="rotate(8 -16.5 22)"/>
+    <rect x="10" y="19" width="13" height="6" rx="2" fill="#38BDF8" transform="rotate(8 16.5 22)"/>
+    <!-- Velocity Vector Arrow -->
+    <line x1="26" y1="0" x2="54" y2="0" stroke="#34D399" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  </g>
+
+  <!-- Telemetry Footer inside Card -->
+  <line x1="742" y1="230" x2="1148" y2="230" stroke="#1E293B" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    <text x="760" y="252" fill="#94A3B8">MPC <tspan fill="#38BDF8" font-weight="700">50Hz</tspan>&#160;<tspan fill="#64748B">(0.85ms)</tspan></text>
+    <text x="926" y="252" fill="#94A3B8">MCU <tspan fill="#34D399" font-weight="700">10kHz</tspan></text>
+    <text x="1024" y="252" fill="#94A3B8">ORIN <tspan fill="#818CF8" font-weight="700">40.6FPS</tspan></text>
+  </g>
+</svg>
