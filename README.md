@@ -40,8 +40,8 @@
       <sub><b>R2 Avionics &amp; Perception Stack</b> · Intel RealSense · STM32H7 CAN FD · Touchscreen Mission UI</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/hk_jetson_vision.jpg" alt="Live Jetson Vision on RTHK Hong Kong Broadcast" width="100%" /><br/>
-      <sub><b>ABU Robocon 2026 Hong Kong (RTHK)</b> · Live Onboard NVIDIA Jetson Stereo Vision &amp; Telemetry</sub>
+      <img src="assets/npic01_r1_r2_champions.jpg" alt="Team NPIC01 R1 and R2 Champion Robots with 1st Place Gold Medals" width="100%" /><br/>
+      <sub><b>Team NPIC01 R1 &amp; R2 — Dual Champion Robots</b> · 1st Place, 13th Cambodia National Robotic Competition 2026</sub>
     </td>
   </tr>
 </table>
